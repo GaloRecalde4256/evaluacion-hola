@@ -2,8 +2,9 @@ apiVersion: apps/v1
 kind: Deployment
 metadata:
   name: evaluacion-hola
+  labels:
+    app.kubernetes.io/part-of: proyecto-final
 spec:
-  replicas: 1
   selector:
     matchLabels:
       app: evaluacion-hola
@@ -11,11 +12,19 @@ spec:
     metadata:
       labels:
         app: evaluacion-hola
+        app.kubernetes.io/part-of: proyecto-final
     spec:
       containers:
         - name: evaluacion-hola
-          image: galorecalde4256/evaluacion-hola:latest
+          image: galorecalde4256/evaluacion-hola:0ab3193b91cd5423731f6d46944b7b7869998aca
           imagePullPolicy: Always
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              cpu: 200m
+              memory: 128Mi
           ports:
             - containerPort: 8000
           envFrom:
