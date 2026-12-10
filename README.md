@@ -126,11 +126,16 @@ devuelve `chao`. Chao debe estar desplegado primero.
 ## Entrega
 
 - [Informe de evaluacion del proyecto (Word)](Informe-evaluacion.docx).
+- Evidencias: [pipeline verde](evidencias/pipeline-hola.png),
+  [tag SHA en Docker Hub](evidencias/dockerhub-hola.png),
+  [pruebas Python locales](evidencias/pruebas-python-local.json) y
+  [salida de tests unitarios](evidencias/tests-unitarios.txt).
 - Repositorio: https://github.com/GaloRecalde4256/evaluacion-hola
 - Imagenes: https://hub.docker.com/r/galorecalde4256/evaluacion-hola/tags
 - Pipeline: https://github.com/GaloRecalde4256/evaluacion-hola/actions
 - URL HTTPS: https://evaluacion-hola-galo-recalde-dev.apps.rm2.thpm.p1.openshiftapps.com/hola
-- Adjuntar capturas del tag SHA y de ambos jobs en verde.
+- Las capturas corresponden a una ejecucion exitosa identificada en el
+  informe; un nuevo push genera otra imagen y otro despliegue.
 - Obtener la URL real con:
 
 ```bash
@@ -139,3 +144,15 @@ oc get route evaluacion-hola -o jsonpath='https://{.spec.host}/hola'
 
 Comprueba esa URL antes de entregarla. Tener manifiestos y pipelines no
 equivale a haber verificado un despliegue real.
+
+### Estado de las pruebas locales (10/12/2026)
+
+Python 3.12.10: 4 tests de hola y 2 de chao aprobados; 6 comprobaciones
+HTTP locales con cuerpo exacto y estado 200, incluida la comunicacion
+hola -> chao. Chao se inicio en 8001 con Flask CLI para no modificar
+el codigo: `python -m flask --app main run --host 127.0.0.1 --port 8001`.
+
+Las pruebas Docker locales siguen pendientes: el cliente existe, pero
+no hay motor disponible y la instalacion de WSL requiere permisos de
+administrador. Las pruebas de contenedores en CI no sustituyen este paso.
+Tambien falta confirmar con el docente los nombres actuales de los repos.

@@ -1,0 +1,12 @@
+Prueba real en Windows (10/12/2026)
+Comando: .\.venv\Scripts\python.exe -m unittest discover
+Repositorio: evaluacion-hola
+Exit code: 0
+
+.[2026-12-10 11:43:45,543] WARNING in main: Request to CHAO_URL failed: <urlopen error connection failed>
+.[2026-12-10 11:43:45,546] ERROR in main: CHAO_URL is not configured
+..
+----------------------------------------------------------------------
+Ran 4 tests in 0.125s
+
+OK

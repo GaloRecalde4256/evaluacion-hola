@@ -1,0 +1,50 @@
+{
+  "timestamp": "2026-12-10T08:15:17.378620-05:00",
+  "platform": "Windows",
+  "python": "3.12.10",
+  "unit_tests": {
+    "evaluacion-chao": 2,
+    "evaluacion-hola": 4,
+    "result": "OK"
+  },
+  "http_checks": [
+    {
+      "url": "http://127.0.0.1:8000/chao",
+      "status": 200,
+      "body": "chao",
+      "expected": "chao"
+    },
+    {
+      "url": "http://127.0.0.1:8000/live",
+      "status": 200,
+      "body": "ok",
+      "expected": "ok"
+    },
+    {
+      "url": "http://127.0.0.1:8001/chao",
+      "status": 200,
+      "body": "chao",
+      "expected": "chao"
+    },
+    {
+      "url": "http://127.0.0.1:8001/live",
+      "status": 200,
+      "body": "ok",
+      "expected": "ok"
+    },
+    {
+      "url": "http://127.0.0.1:8000/live",
+      "status": 200,
+      "body": "ok",
+      "expected": "ok"
+    },
+    {
+      "url": "http://127.0.0.1:8000/hola",
+      "status": 200,
+      "body": "chao",
+      "expected": "chao"
+    }
+  ],
+  "docker_local": "PENDIENTE: WSL requiere permisos de administrador",
+  "note": "Flask CLI permite cambiar el puerto de chao sin modificar main.py."
+}
