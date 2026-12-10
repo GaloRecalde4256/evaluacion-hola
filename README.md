@@ -125,6 +125,7 @@ devuelve `chao`. Chao debe estar desplegado primero.
 
 ## Entrega
 
+- [Informe de evaluacion del proyecto (Word)](Informe-evaluacion.docx).
 - Repositorio: https://github.com/GaloRecalde4256/evaluacion-hola
 - Imagenes: https://hub.docker.com/r/galorecalde4256/evaluacion-hola/tags
 - Pipeline: https://github.com/GaloRecalde4256/evaluacion-hola/actions
