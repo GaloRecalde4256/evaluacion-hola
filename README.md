@@ -125,6 +125,7 @@ devuelve `chao`. Chao debe estar desplegado primero.
 
 ## Entrega
 
+- [Guia practica de contenedores, Kubernetes y OpenShift (Word)](Guia-practica-contenedores-Kubernetes-OpenShift.docx).
 - [Informe de evaluacion del proyecto (Word)](Informe-evaluacion.docx).
 - Evidencias: [pipeline verde](evidencias/pipeline-hola.png),
   [tag SHA en Docker Hub](evidencias/dockerhub-hola.png),
