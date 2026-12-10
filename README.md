@@ -128,6 +128,7 @@ devuelve `chao`. Chao debe estar desplegado primero.
 - Repositorio: https://github.com/GaloRecalde4256/evaluacion-hola
 - Imagenes: https://hub.docker.com/r/galorecalde4256/evaluacion-hola/tags
 - Pipeline: https://github.com/GaloRecalde4256/evaluacion-hola/actions
+- URL HTTPS: https://evaluacion-hola-galo-recalde-dev.apps.rm2.thpm.p1.openshiftapps.com/hola
 - Adjuntar capturas del tag SHA y de ambos jobs en verde.
 - Obtener la URL real con:
 
