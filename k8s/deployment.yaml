@@ -1,0 +1,31 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: evaluacion-hola
+spec:
+  replicas: 1
+  selector:
+    matchLabels:
+      app: evaluacion-hola
+  template:
+    metadata:
+      labels:
+        app: evaluacion-hola
+    spec:
+      containers:
+        - name: evaluacion-hola
+          image: galorecalde4256/evaluacion-hola:latest
+          imagePullPolicy: Always
+          ports:
+            - containerPort: 8000
+          envFrom:
+            - configMapRef:
+                name: evaluacion-hola-config
+          livenessProbe:
+            httpGet:
+              path: /live
+              port: 8000
+          readinessProbe:
+            httpGet:
+              path: /live
+              port: 8000
