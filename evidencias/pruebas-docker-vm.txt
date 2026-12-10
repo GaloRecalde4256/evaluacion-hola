@@ -1,0 +1,201 @@
+ENTORNO=VM_LINUX_POR_SSH
+FECHA=2026-12-10T21:35:40+00:00
+Esta prueba NO es Docker local en Windows.
+Client:
+ Version:           29.10.0
+ API version:       1.57
+ Go version:        go1.27.4
+ Git commit:        fdd4b8e
+ Built:             Tue Nov 17 16:49:50 2026
+ OS/Arch:           linux/amd64
+ Context:           default
+
+Server:
+ Engine:
+  Version:          29.10.0
+  API version:      1.57 (minimum version 1.40)
+  Go version:       go1.27.4
+  Git commit:       06db173
+  Built:            Tue Nov 17 16:50:22 2026
+  OS/Arch:          linux/amd64
+  Experimental:     false
+ containerd:
+  Version:          v2.4.2
+  GitCommit:        b7a25261e029d68978bbf290df0a62fc819b3c51
+ runc:
+  Version:          1.5.3
+  GitCommit:        
+ docker-init:
+  Version:          0.19.0
+  GitCommit:        de40ad0
+Cloning into '/tmp/proyecto-final-docker.wd0tRb6m/evaluacion-chao'...
+Cloning into '/tmp/proyecto-final-docker.wd0tRb6m/evaluacion-hola'...
+SHA_CHAO=bd12d5eea652c99f2d0993adef8ea91c0b7b3edb
+SHA_HOLA=29412930e0610af09920299643f4014019a1d25b
+#0 building with "default" instance using docker driver
+
+#1 [internal] load remote build context
+#1 DONE 0.1s
+
+#2 copy /context /
+#2 DONE 0.1s
+
+#3 [auth] library/python:pull token for registry-1.docker.io
+#3 DONE 0.0s
+
+#4 [internal] load metadata for docker.io/library/python:3.12-alpine
+#4 DONE 0.5s
+
+#5 [1/5] FROM docker.io/library/python:3.12-alpine@sha256:f78d4aeebc7903c6a445e7480e2d765dc0f67e6d235564e66f1f556172e60612
+#5 resolve docker.io/library/python:3.12-alpine@sha256:f78d4aeebc7903c6a445e7480e2d765dc0f67e6d235564e66f1f556172e60612 0.1s done
+#5 DONE 0.3s
+
+#5 [1/5] FROM docker.io/library/python:3.12-alpine@sha256:f78d4aeebc7903c6a445e7480e2d765dc0f67e6d235564e66f1f556172e60612
+#5 sha256:07dc6d8c223296d4c51a7d17f41a90e0ce0533e810173ea077b0b06ca4787716 249B / 249B 0.1s done
+#5 sha256:523f0a6ad4f4bbf929603cf606f8a57fdc936f2f5849f160be47f4ff30663503 412.01kB / 412.01kB 0.0s done
+#5 sha256:bdcb1ad7561a21125e6ea1133cf191cceff6142132040ae9590829b5f3a08ec6 13.80MB / 13.80MB 0.2s
+#5 sha256:916b0eb93fdee80c2fba4dbe91e5d1bec47c7d8424a3a15ad7f7526b3032a30b 3.87MB / 3.87MB 0.1s done
+#5 sha256:bdcb1ad7561a21125e6ea1133cf191cceff6142132040ae9590829b5f3a08ec6 13.80MB / 13.80MB 0.3s done
+#5 extracting sha256:916b0eb93fdee80c2fba4dbe91e5d1bec47c7d8424a3a15ad7f7526b3032a30b 0.1s done
+#5 DONE 0.8s
+
+#5 [1/5] FROM docker.io/library/python:3.12-alpine@sha256:f78d4aeebc7903c6a445e7480e2d765dc0f67e6d235564e66f1f556172e60612
+#5 extracting sha256:523f0a6ad4f4bbf929603cf606f8a57fdc936f2f5849f160be47f4ff30663503 0.1s done
+#5 DONE 0.9s
+
+#5 [1/5] FROM docker.io/library/python:3.12-alpine@sha256:f78d4aeebc7903c6a445e7480e2d765dc0f67e6d235564e66f1f556172e60612
+#5 extracting sha256:bdcb1ad7561a21125e6ea1133cf191cceff6142132040ae9590829b5f3a08ec6
+#5 extracting sha256:bdcb1ad7561a21125e6ea1133cf191cceff6142132040ae9590829b5f3a08ec6 0.5s done
+#5 DONE 1.4s
+
+#5 [1/5] FROM docker.io/library/python:3.12-alpine@sha256:f78d4aeebc7903c6a445e7480e2d765dc0f67e6d235564e66f1f556172e60612
+#5 extracting sha256:07dc6d8c223296d4c51a7d17f41a90e0ce0533e810173ea077b0b06ca4787716 0.0s done
+#5 DONE 1.5s
+
+#6 [2/5] WORKDIR /app
+#6 DONE 1.5s
+
+#7 [3/5] COPY requirements.txt .
+#7 DONE 0.2s
+
+#8 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#8 2.226 Collecting Flask==3.1.2 (from -r requirements.txt (line 1))
+#8 2.251   Downloading flask-3.1.2-py3-none-any.whl.metadata (3.2 kB)
+#8 2.267 Collecting blinker>=1.9.0 (from Flask==3.1.2->-r requirements.txt (line 1))
+#8 2.271   Downloading blinker-1.9.0-py3-none-any.whl.metadata (1.6 kB)
+#8 2.291 Collecting click>=8.1.3 (from Flask==3.1.2->-r requirements.txt (line 1))
+#8 2.298   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#8 2.312 Collecting itsdangerous>=2.2.0 (from Flask==3.1.2->-r requirements.txt (line 1))
+#8 2.316   Downloading itsdangerous-2.2.0-py3-none-any.whl.metadata (1.9 kB)
+#8 2.353 Collecting jinja2>=3.1.2 (from Flask==3.1.2->-r requirements.txt (line 1))
+#8 2.360   Downloading jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#8 2.416 Collecting markupsafe>=2.1.1 (from Flask==3.1.2->-r requirements.txt (line 1))
+#8 2.421   Downloading markupsafe-3.0.4-cp312-cp312-musllinux_1_2_x86_64.whl.metadata (2.7 kB)
+#8 2.444 Collecting werkzeug>=3.1.0 (from Flask==3.1.2->-r requirements.txt (line 1))
+#8 2.448   Downloading werkzeug-3.1.9-py3-none-any.whl.metadata (4.1 kB)
+#8 2.458 Downloading flask-3.1.2-py3-none-any.whl (103 kB)
+#8 2.464 Downloading blinker-1.9.0-py3-none-any.whl (8.5 kB)
+#8 2.470 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#8 2.475 Downloading itsdangerous-2.2.0-py3-none-any.whl (16 kB)
+#8 2.479 Downloading jinja2-3.1.6-py3-none-any.whl (134 kB)
+#8 2.483 Downloading markupsafe-3.0.4-cp312-cp312-musllinux_1_2_x86_64.whl (23 kB)
+#8 2.489 Downloading werkzeug-3.1.9-py3-none-any.whl (228 kB)
+#8 2.509 Installing collected packages: markupsafe, itsdangerous, click, blinker, werkzeug, jinja2, Flask
+#8 3.007 Successfully installed Flask-3.1.2 blinker-1.9.0 click-8.5.1 itsdangerous-2.2.0 jinja2-3.1.6 markupsafe-3.0.4 werkzeug-3.1.9
+#8 3.007 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#8 3.057 
+#8 3.057 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+#8 3.057 [notice] To update, run: pip install --upgrade pip
+#8 DONE 3.9s
+
+#9 [5/5] COPY main.py .
+#9 DONE 0.2s
+
+#10 exporting to image
+#10 exporting layers
+#10 exporting layers 1.0s done
+#10 exporting manifest sha256:47a1003eea57a682082b80c9c0f65e15cc38ef1e00eef855aeea91e88dd6a794 0.0s done
+#10 exporting config sha256:5008b2c5dc700880b7b47e764ec6d5da3e751434009d74c3aad08da772815b49 0.0s done
+#10 exporting attestation manifest sha256:b0573028b525336378018c73ea0e5daa0ec47899d00650c5298909e017715f01 0.0s done
+#10 exporting manifest list sha256:a6d7bfa62b60dce68ae2eed69a66dfdc4616ca9d5d48cdacf49417b3f75735b2
+#10 exporting manifest list sha256:a6d7bfa62b60dce68ae2eed69a66dfdc4616ca9d5d48cdacf49417b3f75735b2 0.1s done
+#10 naming to docker.io/library/proyecto-final-validacion-chao:1796938540-3171700 done
+#10 unpacking to docker.io/library/proyecto-final-validacion-chao:1796938540-3171700
+#10 unpacking to docker.io/library/proyecto-final-validacion-chao:1796938540-3171700 1.2s done
+#10 DONE 2.4s
+#0 building with "default" instance using docker driver
+
+#1 [internal] load remote build context
+#1 DONE 0.1s
+
+#2 copy /context /
+#2 DONE 0.1s
+
+#3 [internal] load metadata for docker.io/library/python:3.12-alpine
+#3 DONE 0.2s
+
+#4 [1/5] FROM docker.io/library/python:3.12-alpine@sha256:f78d4aeebc7903c6a445e7480e2d765dc0f67e6d235564e66f1f556172e60612
+#4 resolve docker.io/library/python:3.12-alpine@sha256:f78d4aeebc7903c6a445e7480e2d765dc0f67e6d235564e66f1f556172e60612 0.1s done
+#4 DONE 0.1s
+
+#5 [2/5] WORKDIR /app
+#5 CACHED
+
+#6 [3/5] COPY requirements.txt .
+#6 CACHED
+
+#7 [4/5] RUN pip install --no-cache-dir -r requirements.txt
+#7 CACHED
+
+#8 [5/5] COPY main.py .
+#8 DONE 1.7s
+
+#9 exporting to image
+#9 exporting layers
+#9 exporting layers 0.3s done
+#9 exporting manifest sha256:109a0c8d48017c8795ac7b82859a01f561c234937d77b8a03611fea10ea11473 0.0s done
+#9 exporting config sha256:64ceab0f8c0cdf141cbbeaf9f959597c98ea983adb0f92bbcaa9d983b1241453 0.0s done
+#9 exporting attestation manifest sha256:5272db3651020bd616e8bd7a26eadea76e67b0ea9f14ba0738f0b355578ee5c8
+#9 exporting attestation manifest sha256:5272db3651020bd616e8bd7a26eadea76e67b0ea9f14ba0738f0b355578ee5c8 0.1s done
+#9 exporting manifest list sha256:fe40d9491a0fbb6916ffa5bb3c9c18a557e92c8e85e6266dbeadb6acf70de265 0.0s done
+#9 naming to docker.io/library/proyecto-final-validacion-hola:1796938540-3171700 done
+#9 unpacking to docker.io/library/proyecto-final-validacion-hola:1796938540-3171700 0.1s done
+#9 DONE 0.7s
+PASS: http://127.0.0.1:32768/live -> HTTP 200; cuerpo exacto: ok
+PASS: http://127.0.0.1:32768/chao -> HTTP 200; cuerpo exacto: chao
+PASS: http://127.0.0.1:32769/live -> HTTP 200; cuerpo exacto: ok
+PASS: http://127.0.0.1:32769/hola -> HTTP 200; cuerpo exacto: chao
+PASS: DNS interno desde hola: http://chao-prueba:8000/live -> HTTP 200; cuerpo exacto: ok
+PASS: DNS interno desde hola: http://chao-prueba:8000/chao -> HTTP 200; cuerpo exacto: chao
+RESULTADO=OK
+COMPROBACIONES_HTTP=6
+UID=1001230000:0
+IMAGEN_CHAO=proyecto-final-validacion-chao:1796938540-3171700
+IMAGEN_HOLA=proyecto-final-validacion-hola:1796938540-3171700
+Se conservan las imagenes, los clones y la evidencia en /tmp/proyecto-final-docker.wd0tRb6m.
+ * Serving Flask app 'main'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.18.0.3:8000
+[33mPress CTRL+C to quit[0m
+172.18.0.1 - - [10/Dec/2026 21:35:57] "GET /live HTTP/1.1" 200 -
+172.18.0.1 - - [10/Dec/2026 21:35:57] "GET /hola HTTP/1.1" 200 -
+294c16cf9866a932eb41b23c1b1c73201eeb2bddef8f87165b6370043e658f28
+ * Serving Flask app 'main'
+ * Debug mode: off
+[31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:8000
+ * Running on http://172.18.0.2:8000
+[33mPress CTRL+C to quit[0m
+172.18.0.1 - - [10/Dec/2026 21:35:57] "GET /live HTTP/1.1" 200 -
+172.18.0.1 - - [10/Dec/2026 21:35:57] "GET /chao HTTP/1.1" 200 -
+172.18.0.3 - - [10/Dec/2026 21:35:57] "GET /chao HTTP/1.1" 200 -
+172.18.0.3 - - [10/Dec/2026 21:35:58] "GET /live HTTP/1.1" 200 -
+172.18.0.3 - - [10/Dec/2026 21:35:58] "GET /chao HTTP/1.1" 200 -
+cfadeb47e68c2e67419d99f02bd3f26f1c68207cc2dabf4f55b502c97e7c1364
+20d56c78449af7e91a7fc8cd7381820e486e760ae5ae738469bdb1bfb82adf08
+EXIT_CODE=0
+EVIDENCIA=/tmp/proyecto-final-docker.wd0tRb6m/resultado-docker-vm.txt

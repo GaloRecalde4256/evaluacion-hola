@@ -130,6 +130,8 @@ devuelve `chao`. Chao debe estar desplegado primero.
   [tag SHA en Docker Hub](evidencias/dockerhub-hola.png),
   [pruebas Python locales](evidencias/pruebas-python-local.json) y
   [salida de tests unitarios](evidencias/tests-unitarios.txt).
+- Docker en la VM por SSH: [registro real](evidencias/pruebas-docker-vm.txt)
+  y [script reproducible](evidencias/validar-docker-vm.sh).
 - Repositorio: https://github.com/GaloRecalde4256/evaluacion-hola
 - Imagenes: https://hub.docker.com/r/galorecalde4256/evaluacion-hola/tags
 - Pipeline: https://github.com/GaloRecalde4256/evaluacion-hola/actions
@@ -152,7 +154,22 @@ HTTP locales con cuerpo exacto y estado 200, incluida la comunicacion
 hola -> chao. Chao se inicio en 8001 con Flask CLI para no modificar
 el codigo: `python -m flask --app main run --host 127.0.0.1 --port 8001`.
 
-Las pruebas Docker locales siguen pendientes: el cliente existe, pero
-no hay motor disponible y la instalacion de WSL requiere permisos de
-administrador. Las pruebas de contenedores en CI no sustituyen este paso.
-Tambien falta confirmar con el docente los nombres actuales de los repos.
+Docker en la VM Linux por SSH: ambas imagenes construidas, contenedores
+con UID `1001230000:0` y 6 comprobaciones HTTP aprobadas, incluida la
+comunicacion por DNS interno. La limpieza termino con `EXIT_CODE=0`.
+No se instalaron herramientas adicionales en Windows para esta alternativa.
+
+Para reproducir en una VM con las herramientas existentes:
+
+```bash
+bash evidencias/validar-docker-vm.sh
+```
+
+El script usa `sudo docker`, puertos locales asignados automaticamente y
+una red propia; limpia solo sus contenedores y red. Conserva imagenes,
+clones y registro en el directorio que indica al terminar. Envia el contexto
+de construccion mediante `tar` por stdin para evitar el acceso de Docker
+a rutas temporales que no sean visibles para su cliente.
+
+Esto NO demuestra Docker local en Windows. Falta confirmar con el docente
+la aceptacion de esta alternativa y los nombres actuales de los repos.
