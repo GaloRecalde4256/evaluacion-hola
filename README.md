@@ -170,6 +170,7 @@ una red propia; limpia solo sus contenedores y red. Conserva imagenes,
 clones y registro en el directorio que indica al terminar. Envia el contexto
 de construccion mediante `tar` por stdin para evitar el acceso de Docker
 a rutas temporales que no sean visibles para su cliente.
+Se conservan finales de linea LF para ejecutar el script en Linux.
 
 Esto NO demuestra Docker local en Windows. Falta confirmar con el docente
 la aceptacion de esta alternativa y los nombres actuales de los repos.
